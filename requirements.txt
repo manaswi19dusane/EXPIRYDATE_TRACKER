@@ -1,0 +1,41 @@
+# ============================================================
+# Expiry Scanner — Python Dependencies
+# Install: pip install -r requirements.txt
+# ============================================================
+
+# ── Core ML ─────────────────────────────────────────────────
+ultralytics>=8.0.0        # YOLOv8 — detection model (Step A/B)
+torch>=2.0.0              # PyTorch backend
+torchvision>=0.15.0
+
+# ── OCR ─────────────────────────────────────────────────────
+easyocr>=1.7.0            # Expiry text recognition (Steps C/D)
+opencv-python>=4.8.0      # Image preprocessing
+Pillow>=10.0.0            # Image handling
+
+# ── Image augmentation (Step 1 - training) ─────────────────
+albumentations>=1.3.0
+
+# ── App UI ──────────────────────────────────────────────────
+streamlit>=1.32.0         # Web app UI
+
+# ── Voice TTS (Step G) ──────────────────────────────────────
+pyttsx3>=2.90             # Offline TTS (Windows/Mac/Linux)
+gTTS>=2.5.0               # Online TTS fallback (Hindi/Marathi)
+pygame>=2.5.0             # Audio playback
+
+# ── Utilities ───────────────────────────────────────────────
+numpy>=1.24.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0         # Training plots
+pandas>=2.0.0             # Data handling
+tqdm>=4.66.0              # Progress bars
+
+# ── Export ──────────────────────────────────────────────────
+onnx>=1.14.0              # ONNX export
+onnxruntime>=1.16.0       # ONNX inference
+
+# ── Optional: Notebook / Colab ──────────────────────────────
+# jupyterlab>=4.0.0
+# ipywidgets>=8.0.0
